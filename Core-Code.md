@@ -4,7 +4,6 @@ The core code is the command handler as I like to call it. This is the code that
 
 You may want to look at the code before I break down this chuck of code into bits.
 `# main input method
-# ------------------------------------------------------------------------------------------------------------
         ## CLI type input thing..
         while running:
             # I would like to make things look nicer but that's not my thing :P
