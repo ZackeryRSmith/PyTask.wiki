@@ -3,7 +3,7 @@
 The core code is the command handler as I like to call it. This is the code that takes an input and converts it to a function call. That is how the command system works. Here is a explanation on how that very code works.
 
 You may want to look at the code before I break down this chuck of code into bits.
-`# main input method
+# main input method
         ## CLI type input thing..
         while running:
             # I would like to make things look nicer but that's not my thing :P
@@ -52,4 +52,4 @@ You may want to look at the code before I break down this chuck of code into bit
         print(f'An error has occured details below\n{exc}\n\nPress enter to re-open old session')
         if input() == 'debug':  # Allows for live testing and debuging
             eval(input())
-        main()`
+        main()
