@@ -48,10 +48,8 @@ You may want to look at the code before I break down this chuck of code into bit
     
     
     # main bug catcher
-    # ------------------------------------------------------------------------------------------------------------
     except Exception as exc:
         print(f'An error has occured details below\n{exc}\n\nPress enter to re-open old session')
         if input() == 'debug':  # Allows for live testing and debuging
             eval(input())
-        main()
-`
+        main()`
